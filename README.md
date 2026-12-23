@@ -16,8 +16,8 @@ I sit at the intersection of software, data, and human behaviour-building clean,
 
 ### Featured Projects
 
-- **[HarvestDirect](./harvestdirect)** *(HTML, CSS, Vanilla JS)* - A mobile-responsive farm-to-consumer South African eCommerce marketplace featuring a Dynamic Season Banner, Bulk-Split Ordering, and client-side state persistence.
-- **[i-Tech Gadgets Online](./i-tech-gadgets)** *(HTML, CSS)* - A multi-page eCommerce storefront built from scratch with a focus on layout hierarchy, typography, and custom external styling.
+- **[HarvestDirect](https://zlxbon023harvestdirect.netlify.app/)** *(HTML, CSS, Vanilla JS)* - A mobile-responsive farm-to-consumer South African eCommerce marketplace featuring a Dynamic Season Banner, Bulk-Split Ordering, and client-side state persistence.
+- **[i-Tech Gadgets Online](https://bongeka-lebohang-zulu.github.io/I-Tech-Gadgets/index.html)** *(HTML, CSS)* - A multi-page eCommerce storefront built from scratch with a focus on layout hierarchy, typography, and custom external styling.
 - **[Quantitative & Psychometric Analysis](./r-data-analysis)** *(R Markdown)* - Statistical modeling, reliability checks, and exploratory data analysis workflows using `tidyverse` and `psych`. *(Check repo for knitted HTML/PDF outputs.)*
 ---
 
